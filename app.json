@@ -1,0 +1,531 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-04T12:03:23.407Z",
+  "item": {
+    "title": "Pastatų 3D analizė",
+    "subtitle": "Lietuvos pastatai · aukštis, tūris ir savivaldybių palyginimas"
+  },
+  "map": {
+    "type": "webscene",
+    "path": "./scene.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": true,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "survey",
+        "name": "Survey",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "18fa3c84d942834497017325f19766580bbca71f03ddfc98474722bcc1020f1e",
+        "guidance": "# Survey\n\n## Overview\n\nFor apps about terrain and three dimensions: lidar, point clouds, elevation, site surveys, mining, construction progress and 3D scenes. The reader inspects a place precisely. Technical and quiet, with one bright signal for what was found.\n\n## Colors\n\nBlue-black surfaces with pale steel text and one lime in dark mode. Light mode is cool grey paper with a deep moss accent, a blue-black header and lime figures on it. Lime marks the finding and the selection, never a large area.\n\n## Typography\n\nOne sans, with the app title and the figures large and light. Panel and block titles are small capitals. State a measurement with its unit and its datum or method. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a floating panel of measurements over the scene, leaving the terrain visible for inspection.\n\n## Elevation & Depth\n\nHairline frames and no shadow in a docked layout. Floating panels are translucent with a blur, so the scene stays present behind them.\n\n## Shapes\n\nSmall corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** measured quantities with units: area, volume, elevation range, point density.\n- **List:** survey areas, flights or features, with the date or the measure as the subtitle; `places` moves the camera between them.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nImagery or a dark gray basemap, and a Web Scene where height matters. Keep overlays thin so the surface reads.\n\n## Do's and Don'ts\n\n- Do let the scene fill the page.\n- Do give each measure its unit and method.\n- Don't fill a panel with lime.\n- Don't cover the terrain with opaque panels.",
+        "tokens": {
+          "light": {
+            "background": "#eef2f3",
+            "surface": "#f9fbfb",
+            "surfaceRaised": "#e1e7e9",
+            "foreground": "#0a1216",
+            "foregroundMuted": "#48555d",
+            "border": "#c5cfd4",
+            "accent": "#456b00",
+            "accentHover": "#3d5e00",
+            "accentActive": "#345100",
+            "accentLabel": "#ffffff",
+            "chrome": "#04090c",
+            "chromeText": "#ebeff2",
+            "chromeAccent": "#bcf053"
+          },
+          "dark": {
+            "background": "#04090c",
+            "surface": "#091015",
+            "surfaceRaised": "#111a1f",
+            "foreground": "#ebeff2",
+            "foregroundMuted": "#89949a",
+            "border": "#2a3439",
+            "accent": "#bcf053",
+            "accentHover": "#c4f268",
+            "accentActive": "#ccf47c",
+            "accentLabel": "#0f1703"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 15,
+            "titleSize": 30,
+            "lineHeight": 1.45,
+            "titleWeight": 300,
+            "titleLetterSpacing": -0.035
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 4,
+          "overlay": {
+            "opacity": 0.88,
+            "blur": 16
+          },
+          "chart": {
+            "light": [
+              "#456b00",
+              "#8160b5",
+              "#aa5f04",
+              "#3377be",
+              "#b4514e",
+              "#098777",
+              "#aa5182",
+              "#687686"
+            ],
+            "dark": [
+              "#bcf053",
+              "#ada3ff",
+              "#94911b",
+              "#59bbfb",
+              "#ed9c55",
+              "#29d5e4",
+              "#f98e88",
+              "#63c98e"
+            ]
+          },
+          "style": {
+            "titles": "caps",
+            "figures": "display"
+          }
+        }
+      },
+      "overrides": {
+        "light": {
+          "background": "#F2E8CF",
+          "surface": "#FAF7EF",
+          "surfaceRaised": "#F2E8CF",
+          "foreground": "#243E29",
+          "foregroundMuted": "#49604A",
+          "border": "#C7CFAD",
+          "accent": "#386641",
+          "accentHover": "#2D5234",
+          "accentActive": "#243E29",
+          "accentLabel": "#FAF7EF",
+          "chrome": "#386641",
+          "chromeText": "#F2E8CF",
+          "chromeAccent": "#A7C957"
+        },
+        "dark": {
+          "background": "#18291D",
+          "surface": "#213827",
+          "surfaceRaised": "#2C4932",
+          "foreground": "#F2E8CF",
+          "foregroundMuted": "#C7CFAD",
+          "border": "#56704D",
+          "accent": "#A7C957",
+          "accentHover": "#BDDA7B",
+          "accentActive": "#D0E6A1",
+          "accentLabel": "#18291D",
+          "chrome": "#213827",
+          "chromeText": "#F2E8CF",
+          "chromeAccent": "#A7C957"
+        },
+        "chart": {
+          "light": [
+            "#386641",
+            "#6A994E",
+            "#A7C957",
+            "#F2E8CF"
+          ],
+          "dark": [
+            "#A7C957",
+            "#6A994E",
+            "#F2E8CF",
+            "#386641"
+          ]
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "kpi",
+            "id": "total-count",
+            "title": "Pastatų atrankoje",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "scope": "layer"
+            },
+            "statistic": "count",
+            "autoPoll": false
+          },
+          {
+            "type": "kpi",
+            "id": "mean-height",
+            "title": "VID. AUKŠTIS",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "where": "BhmMedian >= 0",
+              "scope": "layer"
+            },
+            "statistic": "avg",
+            "field": "BhmMedian",
+            "unit": "m",
+            "autoPoll": false
+          },
+          {
+            "type": "kpi",
+            "id": "total-volume",
+            "title": "VID. TŪRIS",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "where": "BhmVolM3 >= 0",
+              "scope": "layer"
+            },
+            "statistic": "avg",
+            "field": "BhmVolM3",
+            "unit": "m³",
+            "autoPoll": false
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "340px",
+        "title": "Atranka ir palyginimas",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "selector",
+            "id": "municipality",
+            "title": "Savivaldybė",
+            "source": {
+              "layerId": "1a240f1b919-layer-3"
+            },
+            "field": "sav_pav",
+            "control": "dropdown",
+            "limit": 100
+          },
+          {
+            "type": "selector",
+            "id": "height-filter",
+            "title": "Medianinis aukštis, m",
+            "source": {
+              "layerId": "1a240f1b919-layer-3"
+            },
+            "field": "BhmMedian",
+            "control": "range",
+            "limit": 24
+          },
+          {
+            "type": "customMount",
+            "id": "height-distribution",
+            "title": "Pastatų pasiskirstymas pagal aukštį"
+          },
+          {
+            "type": "chart",
+            "id": "municipality-height",
+            "title": "TOP 5 pagal vid. medianinį aukštį, m",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "where": "BhmMedian >= 0",
+              "scope": "layer"
+            },
+            "groupBy": "sav_pav",
+            "statistic": "avg",
+            "field": "BhmMedian",
+            "shape": "bar",
+            "limit": 5,
+            "autoPoll": false
+          },
+          {
+            "type": "chart",
+            "id": "municipality-volume",
+            "title": "TOP 5 pagal bendrą tūrį, m³",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "where": "BhmVolM3 >= 0",
+              "scope": "layer"
+            },
+            "groupBy": "sav_pav",
+            "statistic": "sum",
+            "field": "BhmVolM3",
+            "shape": "bar",
+            "limit": 5,
+            "autoPoll": false
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "310px",
+        "title": "Vietovės ir pastato analizė",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "kpi",
+            "id": "view-count",
+            "title": "Pastatų vaizdo aprėptyje",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "scope": "view"
+            },
+            "statistic": "count",
+            "autoPoll": false
+          },
+          {
+            "type": "customMount",
+            "id": "building-detail",
+            "title": "Pasirinktas pastatas"
+          },
+          {
+            "type": "table",
+            "id": "highest-buildings",
+            "title": "Aukščiausi atrankos pastatai",
+            "source": {
+              "layerId": "1a240f1b919-layer-3",
+              "where": "BhmMedian >= 0",
+              "scope": "layer"
+            },
+            "fields": [
+              {
+                "name": "OBJECTID",
+                "label": "ID"
+              },
+              {
+                "name": "sav_pav",
+                "label": "Savivaldybė"
+              },
+              {
+                "name": "BhmMedian",
+                "label": "Aukštis, m"
+              }
+            ],
+            "orderBy": "BhmMedian DESC",
+            "limit": 5,
+            "autoPoll": false
+          },
+          {
+            "type": "text",
+            "id": "method-note",
+            "content": "3D – kontūrų iškėlimas pagal BhmMedian, ne detalus stogų modelis. Aukštis laikomas metrais (šaltinio apraše vienetai nepatvirtinti); tūris – BhmVolM3, m³. Suvestinės apima filtrų atranką; vaizdo rodiklis – jos dalį dabartinėje aprėptyje. Pastatai braižomi priartinus iki 1:80 000. Neigiamos reikšmės neįtraukiamos į aukščio ir tūrio suvestines.",
+            "format": "plain"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "height": "280px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "height-histogram",
+            "title": "Pastatų skaičius pagal aukščio intervalą"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "compass",
+        "type": "compass",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "workspace-grid",
+        "selector": "body:has(> #app-header)",
+        "declarations": {
+          "display": "grid",
+          "grid-template-columns": "minmax(0, 24%) minmax(0, 1fr) minmax(0, 24%)",
+          "grid-template-rows": "auto minmax(160px, 1fr) 220px",
+          "gap": "10px",
+          "height": "100vh",
+          "box-sizing": "border-box",
+          "padding": "0 12px 12px",
+          "overflow": "hidden"
+        }
+      },
+      {
+        "id": "workspace-main-flatten",
+        "selector": "#app-header + main",
+        "declarations": {
+          "display": "contents"
+        }
+      },
+      {
+        "id": "workspace-header",
+        "selector": "#app-header",
+        "declarations": {
+          "grid-column": "1 / -1",
+          "grid-row": "1",
+          "min-width": "0"
+        }
+      },
+      {
+        "id": "workspace-left-tall",
+        "selector": "#app-region-left",
+        "declarations": {
+          "grid-column": "1",
+          "grid-row": "2 / 4",
+          "height": "100%",
+          "min-height": "0",
+          "width": "100%",
+          "box-sizing": "border-box"
+        }
+      },
+      {
+        "id": "workspace-map-center",
+        "selector": "#app-view",
+        "declarations": {
+          "grid-column": "2",
+          "grid-row": "2",
+          "min-width": "0",
+          "min-height": "0",
+          "width": "100%",
+          "height": "100%"
+        }
+      },
+      {
+        "id": "workspace-right-tall",
+        "selector": "#app-region-right",
+        "declarations": {
+          "grid-column": "3",
+          "grid-row": "2 / 4",
+          "height": "100%",
+          "min-height": "0",
+          "width": "100%",
+          "box-sizing": "border-box"
+        }
+      },
+      {
+        "id": "workspace-chart-center",
+        "selector": "#app-region-footer",
+        "declarations": {
+          "grid-column": "2",
+          "grid-row": "3",
+          "height": "100%",
+          "min-height": "0",
+          "min-width": "0",
+          "width": "100%",
+          "box-sizing": "border-box",
+          "padding": "12px",
+          "overflow": "auto"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "building-analysis",
+        "label": "3D valdymas ir pastato palyginimas",
+        "bundlePath": "./runtime/behaviors/building-analysis-7c51212776034bf4.js",
+        "sourceSha256": "7c51212776034bf414eba42933c2da9be5b435874d3ddc25f2622cc4521006b6",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [
+          "building-detail"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "building-pick",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a240f1b919-layer-3"
+            },
+            "actionId": "building-inspect"
+          }
+        ],
+        "installedAt": "2026-12-04T12:16:51.786Z"
+      },
+      {
+        "id": "height-distribution",
+        "label": "Pastatų aukščio kategorijų skritulinė diagrama",
+        "bundlePath": "./runtime/behaviors/height-distribution-56239c73c17508d6.js",
+        "sourceSha256": "56239c73c17508d6e2c8d02ceea0274440613a3ee8468d92dc9cda9996a4104a",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [
+          "height-distribution"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-04T12:28:57.664Z"
+      },
+      {
+        "id": "height-histogram",
+        "label": "Pastatų skaičius pagal aukščio intervalą",
+        "bundlePath": "./runtime/behaviors/height-histogram-117a21275e13a0c5.js",
+        "sourceSha256": "117a21275e13a0c53277187c26e1680255c2933f5d684b919accb897b499cfe6",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [
+          "height-histogram"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-04T12:49:24.514Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "fd810263-7740-479b-b4e4-1fe56ef5e1c4",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-6053e4ac-f732-4610-94bb-7fab845cef11",
+      "mapName": "New Conversation",
+      "viewMode": "3d",
+      "capturedAt": "2026-12-04T12:05:12.107Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}

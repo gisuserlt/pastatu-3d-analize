@@ -1,0 +1,370 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a240f1b919-layer-3",
+      "disablePopup": true,
+      "title": "Pastatai",
+      "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/p525_90_pastat/FeatureServer/0",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 80000,
+        "maxScale": 0,
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "drawingInfo": {
+          "renderer": {
+            "authoringInfo": {
+              "classificationMethod": "esriClassifyQuantile",
+              "type": "classedColor"
+            },
+            "type": "classBreaks",
+            "visualVariables": [
+              {
+                "type": "sizeInfo",
+                "valueExpression": "Max(0, DefaultValue($feature.BhmMedian, 0))",
+                "valueExpressionTitle": "Medianinis aukštis, m",
+                "legendOptions": {
+                  "showLegend": false
+                },
+                "axis": "height",
+                "valueUnit": "meters"
+              }
+            ],
+            "classBreakInfos": [
+              {
+                "label": "-1.7 – 2.9",
+                "classMaxValue": 2.9004364013671875,
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Extrude",
+                      "size": 1,
+                      "material": {
+                        "color": [
+                          242,
+                          232,
+                          207
+                        ]
+                      },
+                      "edges": {
+                        "type": "solid",
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ],
+                        "transparency": 55,
+                        "size": 0.4
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "> 2.9 – 3.68",
+                "classMaxValue": 3.6810226440429688,
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Extrude",
+                      "size": 1,
+                      "material": {
+                        "color": [
+                          167,
+                          201,
+                          87
+                        ]
+                      },
+                      "edges": {
+                        "type": "solid",
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ],
+                        "transparency": 55,
+                        "size": 0.4
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "> 3.68 – 4.4",
+                "classMaxValue": 4.4070281982421875,
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Extrude",
+                      "size": 1,
+                      "material": {
+                        "color": [
+                          136,
+                          177,
+                          83
+                        ]
+                      },
+                      "edges": {
+                        "type": "solid",
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ],
+                        "transparency": 55,
+                        "size": 0.4
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "> 4.4 – 5.5",
+                "classMaxValue": 5.541656494140625,
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Extrude",
+                      "size": 1,
+                      "material": {
+                        "color": [
+                          106,
+                          153,
+                          78
+                        ]
+                      },
+                      "edges": {
+                        "type": "solid",
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ],
+                        "transparency": 55,
+                        "size": 0.4
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "> 5.5 – 154",
+                "classMaxValue": 154.60174560546875,
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Extrude",
+                      "size": 1,
+                      "material": {
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ]
+                      },
+                      "edges": {
+                        "type": "solid",
+                        "color": [
+                          56,
+                          102,
+                          65
+                        ],
+                        "transparency": 55,
+                        "size": 0.4
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "defaultLabel": "Nėra aukščio",
+            "defaultSymbol": {
+              "type": "PolygonSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      144,
+                      153,
+                      159
+                    ]
+                  }
+                }
+              ]
+            },
+            "field": "BhmMedian",
+            "legendOptions": {
+              "title": "Medianinis aukštis, m"
+            },
+            "minValue": -1.6290664672851562
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "sav_pav",
+                "isEditable": true,
+                "label": "Savivaldybė",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                },
+                "fieldName": "BhmMedian",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "Medianinis aukštis, m",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                },
+                "fieldName": "BhmMax",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "Didžiausias aukštis, m",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 1,
+                  "minimumFractionDigits": 1,
+                  "useGrouping": "always"
+                },
+                "fieldName": "BhmVolM3",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                },
+                "isEditable": true,
+                "label": "Tūris, m³",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "title": "Pastatas {OBJECTID}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "gray-base-layer",
+        "opacity": 1,
+        "title": "Light Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json"
+      },
+      {
+        "id": "gray-reference-layer",
+        "opacity": 1,
+        "title": "Light Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "id": "gray-vector",
+    "title": "Light Gray Canvas",
+    "elevationLayers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ]
+  },
+  "ground": {
+    "layers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ],
+    "transparency": 0,
+    "groundId": "world-elevation"
+  },
+  "heightModelInfo": {
+    "heightModel": "gravity_related_height",
+    "heightUnit": "meter"
+  },
+  "version": "1.40",
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "viewingMode": "global",
+  "initialState": {
+    "environment": {
+      "lighting": {
+        "type": "sun",
+        "datetime": 1773570258000
+      },
+      "atmosphereEnabled": true,
+      "starsEnabled": true,
+      "weather": {
+        "type": "sunny",
+        "cloudCover": 0.5
+      }
+    },
+    "viewpoint": {
+      "camera": {
+        "position": {
+          "spatialReference": {
+            "latestWkid": 3857,
+            "wkid": 102100
+          },
+          "x": 2812879.8770461828,
+          "y": 7300291.493016755,
+          "z": 934.1135911215097
+        },
+        "heading": 20.000000000008605,
+        "tilt": 65.0000000000185
+      },
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": 2812950.6074461634,
+        "ymin": 7301677.772212385,
+        "xmax": 2814863.98521465,
+        "ymax": 7304549.682181069
+      }
+    }
+  }
+}

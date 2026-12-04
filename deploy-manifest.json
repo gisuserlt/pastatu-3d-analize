@@ -1,0 +1,15 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-04T12:05:12.107Z",
+  "title": "Pastatų 3D analizė",
+  "authMode": "public",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-04T12-03-23-fd810263-7740-479b-b4e4-1fe56ef5e1c4/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "scene.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  }
+}
