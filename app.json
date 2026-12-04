@@ -310,19 +310,6 @@
             "autoPoll": false
           },
           {
-            "type": "text",
-            "id": "method-note",
-            "content": "3D – kontūrų iškėlimas pagal BhmMedian, ne detalus stogų modelis. Aukštis laikomas metrais (šaltinio apraše vienetai nepatvirtinti); tūris – BhmVolM3, m³. Suvestinės apima filtrų atranką; vaizdo rodiklis – jos dalį dabartinėje aprėptyje. Pastatai braižomi priartinus iki 1:80 000. Neigiamos reikšmės neįtraukiamos į aukščio ir tūrio suvestines.",
-            "format": "plain"
-          }
-        ]
-      },
-      "footer": {
-        "hidden": false,
-        "height": "280px",
-        "collapsed": false,
-        "blocks": [
-          {
             "type": "customMount",
             "id": "height-histogram",
             "title": "Pastatų skaičius pagal aukščio intervalą"
@@ -392,7 +379,9 @@
         "declarations": {
           "grid-column": "1 / -1",
           "grid-row": "1",
-          "min-width": "0"
+          "min-width": "0",
+          "padding-top": "7px",
+          "padding-bottom": "7px"
         }
       },
       {
@@ -412,7 +401,7 @@
         "selector": "#app-view",
         "declarations": {
           "grid-column": "2",
-          "grid-row": "2",
+          "grid-row": "2 / 4",
           "min-width": "0",
           "min-height": "0",
           "width": "100%",
@@ -443,7 +432,8 @@
           "width": "100%",
           "box-sizing": "border-box",
           "padding": "12px",
-          "overflow": "auto"
+          "overflow": "auto",
+          "display": "none"
         }
       }
     ],
@@ -476,8 +466,8 @@
       {
         "id": "height-distribution",
         "label": "Pastatų aukščio kategorijų skritulinė diagrama",
-        "bundlePath": "./runtime/behaviors/height-distribution-56239c73c17508d6.js",
-        "sourceSha256": "56239c73c17508d6e2c8d02ceea0274440613a3ee8468d92dc9cda9996a4104a",
+        "bundlePath": "./runtime/behaviors/height-distribution-ce6a2547b1a11727.js",
+        "sourceSha256": "ce6a2547b1a11727e1538380e441547cbf3e62d84e21ef4d8b4d035297860081",
         "modulePaths": [
           "esri/core/reactiveUtils"
         ],
@@ -489,13 +479,13 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-04T12:28:57.664Z"
+        "installedAt": "2026-12-04T13:02:11.765Z"
       },
       {
         "id": "height-histogram",
         "label": "Pastatų skaičius pagal aukščio intervalą",
-        "bundlePath": "./runtime/behaviors/height-histogram-117a21275e13a0c5.js",
-        "sourceSha256": "117a21275e13a0c53277187c26e1680255c2933f5d684b919accb897b499cfe6",
+        "bundlePath": "./runtime/behaviors/height-histogram-59b4ea01a9c13bcf.js",
+        "sourceSha256": "59b4ea01a9c13bcf42a17ce4d9c0606abafff8fe3e74a3abeaff660b1db16b7d",
         "modulePaths": [
           "esri/core/reactiveUtils"
         ],
@@ -507,7 +497,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-04T12:49:24.514Z"
+        "installedAt": "2026-12-04T13:12:27.703Z"
       }
     ]
   },

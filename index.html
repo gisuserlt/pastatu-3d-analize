@@ -135,6 +135,8 @@ body:has(> #app-header) {
   grid-column: 1 / -1 !important;
   grid-row: 1 !important;
   min-width: 0 !important;
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
 }
 #app-region-left {
   grid-column: 1 !important;
@@ -146,7 +148,7 @@ body:has(> #app-header) {
 }
 #app-view {
   grid-column: 2 !important;
-  grid-row: 2 !important;
+  grid-row: 2 / 4 !important;
   min-width: 0 !important;
   min-height: 0 !important;
   width: 100% !important;
@@ -170,6 +172,7 @@ body:has(> #app-header) {
   box-sizing: border-box !important;
   padding: 12px !important;
   overflow: auto !important;
+  display: none !important;
 }
     </style>
   </head>
