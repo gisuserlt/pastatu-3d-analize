@@ -312,7 +312,7 @@
           {
             "type": "customMount",
             "id": "height-histogram",
-            "title": "Pastatų skaičius pagal aukščio intervalą"
+            "title": "Pastatų skaičius pagal tūrio intervalą"
           }
         ]
       }
@@ -476,24 +476,6 @@
         "installedAt": "2026-12-04T13:02:11.765Z"
       },
       {
-        "id": "height-histogram",
-        "label": "Pastatų skaičius pagal aukščio intervalą",
-        "bundlePath": "./runtime/behaviors/height-histogram-59b4ea01a9c13bcf.js",
-        "sourceSha256": "59b4ea01a9c13bcf42a17ce4d9c0606abafff8fe3e74a3abeaff660b1db16b7d",
-        "modulePaths": [
-          "esri/core/reactiveUtils"
-        ],
-        "config": {
-          "layerId": "1a240f1b919-layer-3"
-        },
-        "mounts": [
-          "height-histogram"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [],
-        "installedAt": "2026-12-04T13:12:27.703Z"
-      },
-      {
         "id": "municipality-auto-zoom",
         "label": "Automatinis pasirinktos savivaldybės aprėpties rodymas",
         "bundlePath": "./runtime/behaviors/municipality-auto-zoom-6526dd510c2418ac.js",
@@ -508,6 +490,24 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-04T13:39:40.117Z"
+      },
+      {
+        "id": "height-histogram",
+        "label": "Pastatų skaičius pagal tūrio intervalą",
+        "bundlePath": "./runtime/behaviors/height-histogram-13c550eead04f6ff.js",
+        "sourceSha256": "13c550eead04f6ff10f800be01d77271b83694d8e31d26ced269dff457f85d28",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [
+          "height-histogram"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-04T14:00:39.532Z"
       }
     ]
   },
