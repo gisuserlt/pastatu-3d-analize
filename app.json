@@ -245,14 +245,14 @@
           {
             "type": "chart",
             "id": "municipality-volume",
-            "title": "TOP 5 pagal bendrą tūrį, m³",
+            "title": "TOP 5 pagal vid. tūrį, m³",
             "source": {
               "layerId": "1a240f1b919-layer-3",
               "where": "BhmVolM3 >= 0",
               "scope": "layer"
             },
             "groupBy": "sav_pav",
-            "statistic": "sum",
+            "statistic": "avg",
             "field": "BhmVolM3",
             "shape": "bar",
             "limit": 5,
@@ -326,12 +326,6 @@
         "config": {}
       },
       {
-        "id": "compass",
-        "type": "compass",
-        "slot": "top-left",
-        "config": {}
-      },
-      {
         "id": "legend",
         "type": "legend",
         "slot": "bottom-left",
@@ -380,8 +374,8 @@
           "grid-column": "1 / -1",
           "grid-row": "1",
           "min-width": "0",
-          "padding-top": "7px",
-          "padding-bottom": "7px"
+          "padding-top": "3px",
+          "padding-bottom": "3px"
         }
       },
       {
@@ -498,6 +492,22 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-04T13:12:27.703Z"
+      },
+      {
+        "id": "municipality-auto-zoom",
+        "label": "Automatinis pasirinktos savivaldybės aprėpties rodymas",
+        "bundlePath": "./runtime/behaviors/municipality-auto-zoom-6526dd510c2418ac.js",
+        "sourceSha256": "6526dd510c2418acb4a57c0b94b1299e326a71154b84a5a13f999fca319b995a",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-04T13:39:40.117Z"
       }
     ]
   },
